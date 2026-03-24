@@ -16,16 +16,27 @@ The game becomes progressively more difficult as the spawn rate of the circles i
 💥 Penalty when missing targets
 🏆 High score tracking
 🎮 Gameplay
+
+
 Click on the circles before they explode
 Each missed circle reduces your health
 The game ends when you reach 0 HP
 Try to beat your high score!
+
+
 🛠️ Technologies Used
+
 C#
+
 🚀 How to Run
+
+
 Clone the repository
 Open the project in Visual Studio
 Run the application
+
+
+
 📸 Preview
 <img width="779" height="436" alt="image" src="https://github.com/user-attachments/assets/56d94c2e-08fc-44cd-8a53-6c399766870e" />
 
