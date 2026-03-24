@@ -29,4 +29,4 @@ Run the application
 📸 Preview
 <img width="779" height="436" alt="image" src="https://github.com/user-attachments/assets/56d94c2e-08fc-44cd-8a53-6c399766870e" />
 
-(Add a screenshot of your game here)
+
